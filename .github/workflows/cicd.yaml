@@ -1,0 +1,13 @@
+ name: first GHA test
+
+on:
+  push:
+
+jobs:
+  b16_job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: message
+        run: echo "welcome to github action sunil"
+   
